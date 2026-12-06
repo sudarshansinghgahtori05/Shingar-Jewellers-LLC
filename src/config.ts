@@ -51,7 +51,7 @@ export const SITE_CONFIG = {
     landlineHref: 'tel:+97142657578',
     whatsappDisplay: '+971 50 675 4509',
     whatsappDigits: '971506754509',
-    whatsappBaseUrl: 'https://wa.me/971506754509',
+    whatsappBaseUrl: 'https://wa.me',
     emailPrimary: 'shingarj@eim.ae',
     emailSecondary: 'sjewels_dxb@yahoo.com', // Stored in config only; hidden in UI
   },
@@ -173,57 +173,53 @@ export const SITE_CONFIG = {
     ] as DayHours[],
   },
 
-  /**
-   * Unconfirmed services and optional metadata.
-   * Keep false/empty until verified with the showroom owner.
-   */
   services: {
     bridalAndTraditional: true,
-    oldGoldExchangeAndRepairs: false, // Hidden until confirmed by owner
+    oldGoldExchangeAndRepairs: false,
     dailyGoldRateEnquiry: true,
     dubaiCityOfGoldListed: true,
   },
 
-  purities: [] as string[], // Hidden while empty
+  purities: [] as string[],
 
   goldRate: {
-    updatedAt: '', // Hidden while empty, e.g. "5 Dec 2026, 10:30 AM GST"
-    note: '', // Hidden while empty
+    updatedAt: '',
+    note: '',
   },
 
   social: {
-    instagram: '', // Hidden while empty
-    facebook: '', // Hidden while empty
-    tiktok: '', // Hidden while empty
+    instagram: '',
+    facebook: '',
+    tiktok: '',
   },
 
   images: {
     emblem: {
-      src: '/images/shingar-emblem.jpg',
+      src: 'images/shingar-emblem.jpg',
       alt: 'Shingar Jewellers gold crown and lotus emblem',
       objectPosition: '50% 50%',
     },
     hero: {
-      src: '/images/hero-bridal-gold.jpg',
+      src: 'images/hero-bridal-gold.jpg',
       alt: 'Ornate gold bridal choker and layered ruby-accented necklace displayed on black velvet',
       objectPosition: '58% 36%',
     },
     bridalSpotlight: {
-      src: '/images/bridal-spotlight.jpg',
+      src: 'images/bridal-spotlight.jpg',
       alt: 'Complete gold bridal necklace set with matching earrings and maang tikka on emerald velvet',
       objectPosition: '42% 48%',
     },
     boutiqueInterior: {
-      src: '/images/boutique-interior.jpg',
+      src: 'images/boutique-interior.jpg',
       alt: 'Warm champagne and emerald velvet consultation lounge inside a gold jewellery boutique',
       objectPosition: '50% 55%',
     },
     goldRateBackdrop: {
-      src: '/images/gold-rate-backdrop.jpg',
+      src: 'images/gold-rate-backdrop.jpg',
       alt: 'Luminous champagne gold silk folds with subtle warm lighting',
       objectPosition: '60% 55%',
     },
-    ogShare: '/images/og-share.jpg',
+    ogShare: 'images/og-share.jpg',
   },
 
   collections: [
@@ -238,7 +234,7 @@ export const SITE_CONFIG = {
       modalDescriptionAr:
         'استكشفي عقود الأعراس والشوكر والأطقم المتناسقة المختارة لحفلات الزفاف والمناسبات العائلية في صالتنا بهور العنز.',
       categories: ['bridal'],
-      image: '/images/collection-bridal-sets.jpg',
+      image: 'images/collection-bridal-sets.jpg',
       objectPosition: '78% 36%',
       alt: 'Layered gold bridal necklace with ruby accents and pearl drops on black velvet',
       altAr: 'عقد زفاف ذهبي متعدد الطبقات مرصع بالياقوت واللؤلؤ على مخمل أسود',
@@ -252,90 +248,45 @@ export const SITE_CONFIG = {
       shortDescription: 'Carved heirloom kadas and faceted gold bangles.',
       shortDescriptionAr: 'غوايش منقوشة بعناية وأساور ذهبية متعددة الوجوه.',
       modalDescription:
-        'From intricately carved bridal kadas to stackable daily-wear and gifting bangles, discover balanced proportions crafted to pair effortlessly with wedding attire.',
+        'Discover traditional carved kadas, bridal bangle sets and daily-wear gold bangles in a range of wrist sizes and finishes.',
       modalDescriptionAr:
-        'من الأساور العريضة المنقوشة للعرائس إلى الغوايش اليومية والهدايا، بتصاميم متقنة تتناغم مع إطلالات المناسبات.',
-      categories: ['bridal', 'gifting'],
-      image: '/images/collection-bangles.jpg',
-      objectPosition: '48% 52%',
-      alt: 'Carved antique-style gold kadas and diamond-cut bangles on travertine stone',
-      altAr: 'أساور وغوايش ذهبية منقوشة ومصقولة على حجر الترافرتين',
+        'اكتشفي الغوايش المنقوشة التقليدية وأطقم أساور الزفاف والأساور اليومية بمقاسات وتصاميم متنوعة.',
+      categories: ['bridal', 'everyday'],
+      image: 'images/collection-bangles.jpg',
+      objectPosition: '50% 50%',
+      alt: 'Intricately carved gold bangles and kadas arranged on dark velvet',
+      altAr: 'أساور وغوايش ذهبية منقوشة بدقة على مخمل داكن',
       motif: 'bangle',
       whatsappCategoryLabel: 'Bangles & Kadas',
     },
     {
-      id: 'jhumkas',
-      name: 'Jhumkas',
-      nameAr: 'أقراط الجومكا',
-      shortDescription: 'Traditional bell-drop earrings with filigree and pearl details.',
-      shortDescriptionAr: 'أقراط تقليدية متدلية بزخارف ذهبية وتفاصيل اللؤلؤ.',
+      id: 'earrings-jhumkas',
+      name: 'Earrings & Jhumkas',
+      nameAr: 'الأقراط والجهومكا',
+      shortDescription: 'Classic jhumkas, chandbalis and delicate daily studs.',
+      shortDescriptionAr: 'أقراط جهومكا تقليدية وتشاندبالي وأقراط يومية ناعمة.',
       modalDescription:
-        'Classic dome jhumkas, chandbalis and festive drop earrings finished with delicate granulation and pearl fringes for bridal and celebratory dressing.',
+        'From statement wedding jhumkas and chandbalis to lightweight gold drops and studs suited for everyday elegance.',
       modalDescriptionAr:
-        'أقراط جومكا تقليدية وأقراط احتفالية متدلية بتفاصيل دقيقة وحبات اللؤلؤ للأعراس والمناسبات.',
-      categories: ['bridal'],
-      image: '/images/collection-earrings-rings.jpg',
-      objectPosition: '28% 55%',
-      alt: 'Pair of ornate gold filigree jhumka earrings with pearl drops on dark marble',
-      altAr: 'زوج من أقراط الجومكا الذهبية المزخرفة باللؤلؤ على رخام داكن',
+        'من أقراط الجهومكا والتشاندبالي الفاخرة للمناسبات إلى الأقراط الذهبية الخفيفة المناسبة للإطلالة اليومية.',
+      categories: ['bridal', 'everyday', 'gifting'],
+      image: 'images/collection-earrings-rings.jpg',
+      objectPosition: '45% 45%',
+      alt: 'Traditional gold jhumka earrings with intricate filigree craftsmanship',
+      altAr: 'أقراط جهومكا ذهبية تقليدية بتفاصيل دقيقة',
       motif: 'jhumka',
-      whatsappCategoryLabel: 'Jhumkas',
+      whatsappCategoryLabel: 'Earrings & Jhumkas',
     },
     {
       id: 'rings',
-      name: 'Rings',
+      name: 'Gold Rings',
       nameAr: 'الخواتم الذهبية',
-      shortDescription: 'Filigree cocktail rings and timeless everyday gold bands.',
-      shortDescriptionAr: 'خواتم مزخرفة للمناسبات وخواتم ذهبية يومية أنيقة.',
+      shortDescription: 'Statement cocktail rings, bands and gifting pieces.',
+      shortDescriptionAr: 'خواتم بارزة ودبل وخواتم مناسبة للهدايا.',
       modalDescription:
-        'Statement filigree gold rings alongside comfortable everyday designs, sized and selected in store for engagements, milestones and daily wear.',
+        'Browse ornate traditional rings, sleek gold bands and milestone gifting designs at our Deira showroom.',
       modalDescriptionAr:
-        'خواتم ذهبية مزخرفة للمناسبات إلى جانب تصاميم مريحة للارتداء اليومي والخطوبة والهدايا.',
-      categories: ['everyday'],
-      image: '/images/collection-rings.jpg',
-      objectPosition: '48% 58%',
-      alt: 'Three ornate filigree gold rings accented with tiny pearls on dark marble',
-      altAr: 'ثلاثة خواتم ذهبية مزخرفة بتفاصيل اللؤلؤ على رخام داكن',
-      motif: 'ring',
-      whatsappCategoryLabel: 'Rings',
-    },
-    {
-      id: 'chains-necklaces',
-      name: 'Chains & Necklaces',
-      nameAr: 'السلاسل والعقود',
-      shortDescription: 'Refined gold chains and pendant necklaces for daily wear.',
-      shortDescriptionAr: 'سلاسل ذهبية راقية وعقود بتعليقات للارتداء اليومي.',
-      modalDescription:
-        'Delicate link chains, medallion pendants and wearable gold necklaces chosen for everyday elegance and effortless layering.',
-      modalDescriptionAr:
-        'سلاسل ذهبية متقنة وتعليقات رقيقة مختارة للأناقة اليومية والتنسيق البسيط.',
-      categories: ['everyday'],
-      image: '/images/collection-chains-necklaces.jpg',
-      objectPosition: '54% 56%',
-      alt: 'Layered gold chains with a filigree medallion pendant draped over travertine stone',
-      altAr: 'سلاسل ذهبية متدرجة مع تعليقة دائرية مزخرفة على حجر الترافرتين',
-      motif: 'chain',
-      whatsappCategoryLabel: 'Chains & Necklaces',
-    },
-    {
-      id: '24k-gold-coins',
-      name: '24K Gold Coins',
-      nameAr: 'عملات ذهب عيار 24',
-      shortDescription: 'Pure 24K gold coins for auspicious gifting and savings.',
-      shortDescriptionAr: 'عملات ذهبية خالصة عيار 24 للهدايا المباركة والادخار.',
-      modalDescription:
-        '24K gold coins ideal for wedding gifting, Eid, newborn blessings and long-term savings. Message us on WhatsApp for today’s rate and available weights.',
-      modalDescriptionAr:
-        'عملات ذهب عيار 24 مثالية لهدايا الأعراس والعيد والمواليد والادخار. راسلنا عبر واتساب لمعرفة سعر اليوم والأوزان المتوفرة.',
-      categories: ['investment', 'gifting'],
-      image: '/images/collection-24k-coins-chains.jpg',
+        'تصفحي الخواتم التقليدية المزخرفة والدبل الأنيقة وتصاميم الهدايا في صالتنا بديرة.',
+      categories: ['everyday', 'gifting'],
+      image: 'images/collection-rings.jpg',
       objectPosition: '50% 50%',
-      alt: 'Embossed 24K gold coins arranged beside gold chains on cream suede and walnut',
-      altAr: 'عملات ذهب عيار 24 منقوشة بجانب سلاسل ذهبية على شامواه كريمي وخشب جوز',
-      motif: 'coin',
-      whatsappCategoryLabel: '24K Gold Coins',
-    },
-  ] as CollectionItem[],
-} as const;
-
-export type SiteConfig = typeof SITE_CONFIG;
